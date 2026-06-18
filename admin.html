@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administrar Mascota</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+<h1>Administrar Mascota</h1>
+
+<div class="card">
+
+<input type="text" id="nombre" placeholder="Nombre"><br><br>
+
+<input type="text" id="raza" placeholder="Raza"><br><br>
+
+<input type="text" id="edad" placeholder="Edad"><br><br>
+
+<input type="text" id="sexo" placeholder="Sexo"><br><br>
+
+<input type="text" id="color" placeholder="Color"><br><br>
+
+<input type="text" id="descripcion" placeholder="Descripción"><br><br>
+
+<input type="text" id="whatsapp" placeholder="WhatsApp"><br><br>
+
+<input type="text" id="instagram" placeholder="Instagram"><br><br>
+
+<input type="text" id="foto" placeholder="URL de foto"><br><br>
+
+<label><strong>Estado de la mascota</strong></label>
+<br><br>
+
+<select id="estado">
+  <option value="casa">🏠 En casa</option>
+  <option value="perdido">🚨 Perdido</option>
+  <option value="encontrado">✅ Encontrado</option>
+</select>
+
+<br><br>
+
+<button id="guardar" class="btn verde">
+Guardar cambios
+</button>
+
+<br><br>
+
+<button id="logout" class="btn rosa">
+Cerrar sesión
+</button>
+
+</div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>
